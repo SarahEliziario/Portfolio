@@ -1,22 +1,22 @@
-# 💜 My Portfolio
+#  Meu Portfólio
 
-Welcome to my portfolio repository!
+Bem-vindo ao repositório do meu **portfólio**!
 
-This project was created using **HTML, CSS, and JavaScript** as a way to practice web development and build a professional portfolio. Here, I share a little about myself, my skills, the technologies I'm learning, and some of the projects I have developed.
+Este projeto foi desenvolvido utilizando **HTML, CSS e JavaScript** como forma de praticar desenvolvimento web e criar um espaço profissional para apresentar meu trabalho. Aqui, compartilho um pouco sobre mim, minhas habilidades, as tecnologias que estou aprendendo e alguns dos projetos que desenvolvi.
 
-The website has a modern, responsive, and technology-inspired design with a dark theme and purple colors. My goal was to create a clean and organized portfolio that is easy to navigate and visually appealing.
+O site possui um design moderno, responsivo e organizado, com uma proposta visual minimalista e profissional. Meu objetivo foi criar um portfólio agradável, fácil de navegar e que apresentasse minhas informações e projetos de forma clara.
 
-## Features
+## Funcionalidades
 
-* 🏠 Home page
-* 👩‍💻 About Me
-* 💻 Skills and Technologies
-* 📂 Projects
-* 📜 Certificates
-* 📬 Contact Information
+* 🏠 Página inicial
+* 👩‍💻 Sobre mim
+* 💻 Habilidades e tecnologias
+* 📂 Projetos
+* 📜 Certificados
+* 📬 Informações de contato
 
-## Purpose
+## Objetivo
 
-This portfolio represents my learning journey in programming. It is a place where I can share my progress, improve my development skills, and keep adding new projects over time.
+Este portfólio representa parte da minha jornada de aprendizado em programação e desenvolvimento de software. Ele serve como um espaço para apresentar minha evolução, compartilhar meus projetos e continuar aprimorando minhas habilidades ao longo do tempo.
 
-Thank you for visiting my repository! I hope you enjoy exploring my portfolio. 🚀
+Obrigado por visitar meu repositório! Espero que goste de conhecer meu trabalho. 🚀
